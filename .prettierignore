@@ -1,0 +1,5 @@
+dist
+coverage
+node_modules
+pnpm-lock.yaml
+northstar_os_frontend_requirements.pdf

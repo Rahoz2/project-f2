@@ -1,0 +1,25 @@
+:root {
+  --color-ink-950: #0b1020;
+  --color-ink-900: #151c2e;
+  --color-slate-700: #25314a;
+  --color-pearl-50: #f8f5ee;
+  --color-pearl-100: #f1ebdd;
+  --color-mint-400: #35d7a1;
+  --color-blue-400: #6ea8ff;
+  --color-coral-400: #ff7a59;
+  --radius-card: 22px;
+  --radius-control: 14px;
+  --shadow-soft: 0 18px 50px rgb(11 16 32 / 0.16);
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
